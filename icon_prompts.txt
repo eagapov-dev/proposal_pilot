@@ -1,0 +1,48 @@
+=== ВАРИАНТ 1: Sparkle + Document (РЕКОМЕНДУЕТСЯ) ===
+
+A minimalist app icon for a Chrome extension called "ProposalPilot". Modern flat design. Purple gradient background from #667eea to #764ba2. White sparkle/star symbol combined with a document/paper icon in the center. Clean, simple, professional. Perfect square icon with slightly rounded corners. No text. High contrast. Suitable for 16x16 to 128x128 sizes. Style: flat design, minimalist, modern UI/UX
+
+
+=== ВАРИАНТ 2: Magic Wand + Document ===
+
+Chrome extension icon design. Purple to violet gradient background (#667eea to #764ba2). White magic wand with sparkles touching a document/paper sheet icon. Minimalist flat design, clean lines, high contrast. Perfect square 512x512px. Rounded corners (20% radius). Professional, modern, suitable for small sizes (16px-128px). No text, no shadows, no 3D effects. Style: Material Design, flat illustration
+
+
+=== ВАРИАНТ 3: AI Brain + Pen ===
+
+App icon for AI writing assistant. Purple gradient circular background (#667eea to #764ba2). White minimalist icon: AI chip/brain symbol combined with a fountain pen. Flat design, geometric shapes, clean and modern. Square icon 512x512px with soft rounded corners. High contrast white on purple gradient. No text, no realistic details, pure minimalist style. Perfect for 16x16 scaling.
+
+
+=== ВАРИАНТ 4: Sparkle + Checklist ===
+
+Minimal Chrome extension icon. Purple to indigo gradient background (hex: 667eea to 764ba2). White outlined icons: large sparkle/star overlapping a checklist with checkmarks. Flat design, 2D, vector style, clean lines. 512x512 pixels, rounded square (border-radius 15%). High contrast, optimized for small sizes. No shadows, no gradients on icons (solid white only). Style: iOS app icon, minimalist, modern
+
+
+=== ВАРИАНТ 5: Lightning + Document Stack ===
+
+Professional app icon design. Background: smooth purple to violet gradient (#667eea → #764ba2). Center icon: white lightning bolt symbol next to stacked document pages. Ultra minimalist, flat design, geometric shapes only. 512x512px perfect square, rounded corners (12px radius). High legibility at 16px size. No text, no texture, pure flat colors (white + gradient). Design style: Google Material Design
+
+
+=== ВАРИАНТ 6: Robot Head + Quote ===
+
+Chrome extension app icon. Purple gradient circular badge (#667eea to #764ba2). White minimalist robot head icon with a speech bubble/quote mark. Flat vector design, clean geometric shapes. 512x512 pixels, square with rounded corners. Optimized for scaling down to 16x16. No text, no shadows, solid white icon on gradient. Style: modern, friendly, professional
+
+
+=== ВАРИАНТ 7: Rocket + Stars ===
+
+Modern app icon for productivity tool. Vibrant purple to violet gradient background (#667eea → #764ba2). White rocket icon launching upward with sparkle stars trail. Minimalist flat design, simple shapes, high contrast. 512x512px square icon, slightly rounded corners (10%). Clean, professional, energetic vibe. No text, no 3D effects, pure flat illustration. Optimized for 16px to 128px display sizes.
+
+
+=== ВАРИАНТ 8: Graph Up + AI Chip ===
+
+Professional Chrome extension icon. Purple gradient background from #667eea (top) to #764ba2 (bottom). White icon: upward trending arrow/graph combined with AI circuit pattern. Flat design, minimalist, geometric, clean lines. 512x512 pixels perfect square, rounded corners (15px). High contrast for small size visibility (16px-128px). No text, no shadows, no gradients on icon elements. Style: clean, modern, business professional
+
+
+==================================================
+ДЛЯ MIDJOURNEY - добавь в конец:
+--ar 1:1 --v 6 --style raw
+
+ДЛЯ STABLE DIFFUSION - добавь:
+Positive: app icon design, flat design, minimalist, high quality, 4k, vector art, clean, professional
+Negative: text, letters, words, 3D, realistic, photo, blurry
+==================================================

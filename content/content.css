@@ -1,0 +1,89 @@
+/* Content script styles for injected UI */
+
+.proposal-pilot-button-wrapper {
+  margin-bottom: 12px;
+}
+
+.proposal-pilot-generate-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 8px rgba(102, 126, 234, 0.3);
+}
+
+.proposal-pilot-generate-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+}
+
+.proposal-pilot-generate-btn:active {
+  transform: translateY(0);
+}
+
+.proposal-pilot-generate-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.proposal-pilot-generate-btn svg {
+  width: 16px;
+  height: 16px;
+  animation: sparkle 2s ease-in-out infinite;
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1) rotate(0deg);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.1) rotate(180deg);
+  }
+}
+
+/* Notification styles */
+.proposal-pilot-notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  padding: 14px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  z-index: 999999;
+  opacity: 0;
+  transform: translateY(-10px);
+  transition: all 0.3s ease;
+}
+
+.proposal-pilot-notification.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.proposal-pilot-notification-success {
+  background: #10b981;
+  color: white;
+}
+
+.proposal-pilot-notification-error {
+  background: #ef4444;
+  color: white;
+}
+
+.proposal-pilot-notification-info {
+  background: #3b82f6;
+  color: white;
+}

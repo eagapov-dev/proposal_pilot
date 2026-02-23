@@ -1,0 +1,51 @@
+{
+  "manifest_version": 3,
+  "name": "ProposalPilot — AI Proposal Generator for Upwork",
+  "version": "1.0.0",
+  "description": "Generate winning Upwork proposals with AI. Save time, win more jobs.",
+  "permissions": [
+    "storage",
+    "sidePanel",
+    "activeTab",
+    "tabs"
+  ],
+  "host_permissions": [
+    "https://www.upwork.com/*",
+    "https://api.anthropic.com/*"
+  ],
+  "background": {
+    "service_worker": "background/service-worker.js",
+    "type": "module"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.upwork.com/jobs/*",
+        "https://www.upwork.com/ab/proposals/job/*/apply*",
+        "https://www.upwork.com/nx/search/*",
+        "https://www.upwork.com/nx/find-work/*",
+        "https://www.upwork.com/nx/find-work",
+        "https://www.upwork.com/ab/find-work/*",
+        "https://www.upwork.com/ab/jobs/search/*"
+      ],
+      "js": ["content/content.js"],
+      "css": ["content/content.css"]
+    }
+  ],
+  "side_panel": {
+    "default_path": "sidepanel/index.html"
+  },
+  "action": {
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    },
+    "default_title": "ProposalPilot"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
